@@ -4,7 +4,7 @@ An open tool from the Climate Health Ledger Project. An organization enters what
 
 ## Use it
 
-Open the Program Estimator at https://tool.climatehealthledger.org/, or download `index.html` and open it in a browser. The earlier address, richmond-chlp.github.io/chlp-tool-alpha, forwards there. An entry takes about 30 minutes.
+Open the Program Estimator at https://tool.climatehealthledger.org/, or download `index.html` and open it in a browser. The earlier address, richmond-chlp.github.io/chlp-tool-alpha, forwards there.
 
 The page first asks what the implementer's funders measure: health, climate or both. The answer sets which result leads and which causal chain opens; the other ledger still shows beside it. In the implementer's view, the page then goes one step at a time, from what the program delivers to its costs, adjustments and emissions, and each step folds to a summary once done. "Show every step" opens them all, and a bar at the foot of the screen keeps the result in view. Two examples show how it works: solar-powered oxygen in one hospital, and, when climate leads, ten electric school buses.
 
@@ -14,7 +14,7 @@ The same estimate reads at three depths. The implementer's view gives the result
 
 ## The three ledgers
 
-Each result is read on three ledgers, each in its own unit: health in DALYs, climate in metric tons of CO2e, and animal welfare. Health and climate are the work today. The animal welfare ledger is shown and marked "Not yet assessed", with no figure.
+Each result is read on three ledgers, each in its own unit: health in DALYs, climate in metric tons of CO2e, and animal welfare. Health and climate are the work today. The animal welfare ledger shows no figure yet. For most listed interventions it reads "Does not apply", because CHLP found no effect on animals to count. For the two entries whose assessment reaches farmed animals, and for an intervention of the user's own, it reads "No figure yet".
 
 The climate figure comes after the share that would have happened anyway, as the health figure does. Its cost for each metric ton of CO2e cut is read against CHLP's climate bar of $332, what buyers pay to remove carbon. That bar measures no damage, and it is never added to the health measure.
 
@@ -26,11 +26,12 @@ Health and climate can also be read together, through a rate that converts tons 
 
 ## The Funder's Ledger
 
-`chlp-funder-ledger.html`, the Funder's Ledger, is a first form of a page for funders. It reads several shared entries side by side and compares peers in one portfolio. It stores nothing; entries reach it as copied text or as files the implementer sends. The funder's copy of an entry names this page's address. Placeholder entries show how it reads; every name and figure on them is invented.
+`chlp-funder-ledger.html`, the Funder's Ledger, is a first form of a page for funders. It reads several shared entries side by side and compares peers in one portfolio. Entries reach it as copied text or as files the implementer sends. It keeps nothing unless the funder chooses "Keep this list on this device". The funder's copy of an entry names this page's address. Placeholder entries show how it reads; every name and figure on them is invented.
 
 ## What happens to what you enter
 
-- The page runs in your browser. It loads nothing from another address, and it stores and sends nothing unless you choose "Send to CHLP".
+- The page runs in your browser and loads nothing from another address. It sends nothing unless you choose "Send to CHLP", and it keeps nothing unless you choose "Keep my entries on this device".
+- Keeping entries is optional and off until you ask. Your browser then stores each entry on your device as you type, and CHLP receives nothing. An entry stays until you remove it or clear the browser's data. Leave this off on a shared computer.
 - Sharing is optional. To share an entry with CHLP, tick "To CHLP" under "Your entry", answer the three questions on consent, read what CHLP stores, and press "Send to CHLP". You can instead copy the entry, or save it as a file, and send it to richmond@climatehealthledger.org.
 - When you send it, CHLP keeps the entry in a private spreadsheet that it shares with no one. If you answered "Yes if anonymized", the page removes your program's name, organization, place, written descriptions, notes and tracker before sending. If you answered "No", only your feedback on the tool is sent. Your contact, if you give one, is kept apart from the entry and never published. The page shows a receipt, and CHLP deletes the entry on request.
 - An entry that reaches CHLP without the three answers on consent, by any route, is read as feedback only, and CHLP keeps no copy of it.
@@ -39,11 +40,11 @@ Health and climate can also be read together, through a rate that converts tons 
 
 ## Browsers
 
-Each page is about 1.3 MB and carries its own PDF reader for the studies behind the figures, and its own reader and writer for spreadsheets. Both need a recent browser: Safari 16.4 or later, Firefox 113 or later, or a current Chrome or Edge. In an older browser the rest of the page works, and the study reader and the spreadsheet buttons say they cannot open.
+Each page is about 1.4 to 1.5 MB and carries its own PDF reader for the studies behind the figures, and its own reader and writer for spreadsheets. Both need a recent browser: Safari 16.4 or later, Firefox 113 or later, or a current Chrome or Edge. In an older browser the rest of the page works, and the study reader and the spreadsheet buttons say they cannot open.
 
 ## Status
 
-Beta 0.1, November 23, 2026, built from the CHLP spreadsheet, version 0.28, November 25, 2026. The tool is in open beta: anyone who wants to test it can, on any intervention, and give feedback. Its factors follow CHLP's assessments as issued on November 25, 2026, and every source names its assessment's current version. Version 0.28 asks which ledger leads, shows the co-benefit for each $1 million spent with health read against the $100 reference point and climate against its bar, goes one step at a time for implementers, reads and writes the CHLP spreadsheet, and lets an implementer send an entry to CHLP after consent. No cost per DALY has changed. For programs in the United States, the result is also set beside the US national bar of about $760,000 for a healthy year, the federal value at September 2026 prices. On November 26, 2026, the pages took CHLP's logo, one header and footer, results to three significant figures, and CHLP's assessments named in words; they are served from tool.climatehealthledger.org. A test version: figures and wording may change.
+Beta 0.1, built from the CHLP spreadsheet, version 0.30. The tool is in open beta: anyone who wants to test it can, on any intervention, and give feedback. Its factors follow CHLP's assessments as issued on November 25, 2026, and every source names its assessment's current version. Since version 0.28 the page asks which ledger leads, shows the co-benefit for each $1 million spent with health read against the $100 reference point and climate against its bar, goes one step at a time for implementers, reads and writes the CHLP spreadsheet, and lets an implementer send an entry to CHLP after consent. No cost per DALY has changed. For programs in the United States, the result is also set beside the US national bar of about $760,000 for a healthy year, the federal value at September 2026 prices. On November 26, 2026, the pages took CHLP's logo, one header and footer, results to three significant figures, and CHLP's assessments named in words; they are served from tool.climatehealthledger.org. On December 3, 2026, the two examples moved to their own pages, the page began to offer to keep entries on the user's own device, and the animal welfare ledger began to say where it does not apply. A test version: figures and wording may change.
 
 ## License
 
