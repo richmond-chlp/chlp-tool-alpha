@@ -1,10 +1,6 @@
-This repository is released under two licenses.
-
-1. Code
-
 MIT License
 
-Copyright (c) 2026 Richmond Chua, Climate Health Ledger Project
+Copyright (c) 2026 Richmond Chua
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -23,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-2. Text, factors and figures
-
-The written content, factors and figures in this repository are licensed under
-the Creative Commons Attribution 4.0 International License (CC BY 4.0).
-You may share and adapt them for any purpose, provided you give appropriate
-credit to the Climate Health Ledger Project, link to the license, and indicate
-if changes were made. Full text: https://creativecommons.org/licenses/by/4.0/legalcode
